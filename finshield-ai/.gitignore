@@ -1,8 +1,8 @@
 # Secrets
 .env
 
-# Model checkpoints (keep only final saved_model/)
-saved_model/checkpoint-*/
+# Model weights (too large for GitHub — stored on HuggingFace Hub)
+saved_model/
 
 # Generated reports
 reports/
