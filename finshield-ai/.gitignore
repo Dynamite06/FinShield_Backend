@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Model checkpoints (keep only final saved_model/)
+saved_model/checkpoint-*/
+
+# Generated reports
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# Logs
+logs/
+
+# Training artifacts
+training/dataset.csv

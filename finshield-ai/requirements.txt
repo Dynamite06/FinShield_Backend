@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+transformers[torch]
+torch
+pandas
+scikit-learn
+datasets
+tldextract
+accelerate>=1.1.0
+groq
+python-dotenv
